@@ -1,0 +1,26 @@
+# Module 1
+Module 1/.env
+Module 1/venv/
+Module 1/__pycache__/
+Module 1/wandb/
+Module 1/runs/
+Module 1/*.py[cod]
+
+# Module JWT
+Module JWT/.env
+Module JWT/venv/
+Module JWT/__pycache__/
+Module JWT/wandb/
+Module JWT/runs/
+Module JWT/*.py[cod]
+
+# Module 2
+Module 2/.env
+Module 2/venv/
+Module 2/__pycache__/
+Module 2/*.py[cod]
+Module 2/llm_decoder_model/
+Module 2/llm_encoder_model/
+Module 2/llm_encoder_decoder_model/
+Module 2/wandb/
+Module 2/runs/
