@@ -4,6 +4,7 @@ from pydantic import BaseModel, Field
 
 from test_llm_decoder import generate_text as  decoder_gt
 from test_llm_encoder_decoder import generate_text as encoder_decoder_gt
+from test_llm_encoder import generate_text as encoder_gt
 
 app = FastAPI()
 
@@ -30,6 +31,18 @@ def encoder_decoder_generate(request: GenerationRequest):
     return {
         "prompt": request.prompt,
         "output": encoder_decoder_gt(
+            request.prompt,
+            request.temperature,
+            request.top_k,
+            request.top_p
+        )
+    }
+
+@app.post("/encoder/generate")
+def encoder_generate(request: GenerationRequest):
+    return {
+        "prompt": request.prompt,
+        "output": encoder_gt(
             request.prompt,
             request.temperature,
             request.top_k,
