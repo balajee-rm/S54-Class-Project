@@ -24,3 +24,11 @@ Module 2/llm_encoder_model/
 Module 2/llm_encoder_decoder_model/
 Module 2/wandb/
 Module 2/runs/
+
+# Module Tokenization
+Module Tokenization/.env
+Module Tokenization/venv/
+Module Tokenization/__pycache__/
+Module Tokenization/wandb/
+Module Tokenization/runs/
+Module Tokenization/*.py[cod]
